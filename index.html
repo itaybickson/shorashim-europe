@@ -33,6 +33,7 @@
   --good:#5cc196; --mid:#e2b557; --low:#e88080; color-scheme:dark}
 
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--body);
   padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -80,7 +81,7 @@ p{margin:0}
 .record dd{margin:0;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .record dd .he{font-family:var(--body);color:var(--muted);font-weight:400;font-size:13px}
 .record .tag{position:absolute;top:-12px;inset-inline-start:16px;background:var(--paper);border:1px solid var(--rule);border-radius:999px;font:500 11px/1 var(--mono);padding:6px 10px;color:var(--muted)}
-.seal{position:absolute;bottom:-26px;inset-inline-end:-14px;width:118px;height:118px;border-radius:50%;border:3px double var(--stamp);color:var(--stamp);
+.seal{position:absolute;bottom:-34px;right:-18px;width:118px;height:118px;border-radius:50%;border:3px double var(--stamp);color:var(--stamp);
   display:grid;place-content:center;text-align:center;transform:rotate(14deg);background:color-mix(in srgb,var(--card) 70%,transparent);
   font:500 10px/1.25 var(--mono);letter-spacing:.08em;animation:press .7s cubic-bezier(.2,1.6,.4,1) .4s both}
 .seal b{font:900 22px/1 var(--display);letter-spacing:0;margin-block:3px}
