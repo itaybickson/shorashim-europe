@@ -101,7 +101,9 @@ section.block{padding-block:72px}
 .steps p{color:var(--muted)}
 .steps .price{font:500 13px var(--mono);color:var(--ink);direction:ltr;text-align:right}
 .steps{padding:0}
-@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.steps.steps4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.steps.steps4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.steps,.steps.steps4{grid-template-columns:1fr}}
 
 /* quiz */
 .quizwrap{background:var(--card);border-block:1px solid var(--rule)}
@@ -217,10 +219,11 @@ footer .ltr{direction:ltr;unicode-bidi:isolate}
   <section class="block wrap" id="how">
     <p class="eyebrow">איך זה עובד</p>
     <h2 style="margin-top:10px">משאלה של שתי דקות ועד תיק מוכן לקונסוליה</h2>
-    <ol class="steps">
-      <li><h3>בודקים אם יש סיכוי</h3><p>חמש שאלות על בן המשפחה שנולד באירופה. התשובה מגיעה מיד, עם הסיבות.</p><p class="price">חינם</p></li>
-      <li><h3>מוצאים את המסמכים</h3><p>מחפשים את רשומות הלידה, הנישואין והאזרחות בארכיונים בפולין, ליטא, ישראל ועוד, ומזמינים עותקים רשמיים.</p><p class="price">בדיקת תיק מ-₪290</p></li>
-      <li><h3>מגישים בקונסוליה</h3><p>מקבלים תיק מסודר עם תרגומים וטפסים, ומגישים בעצמכם. במקרים מורכבים נפנה אתכם לעורך דין.</p><p class="price">לפי הצעת מחיר</p></li>
+    <ol class="steps steps4">
+      <li><h3>בדיקה ראשונית</h3><p>חמש שאלות על בן המשפחה שנולד באירופה. התשובה מגיעה מיד, עם הסיבות.</p><p class="price">חינם</p></li>
+      <li><h3>בדיקת תיק</h3><p>עוברים על כל ענפי המשפחה, ומקבלים דוח בכתב: מה הסיכוי, אילו מסמכים צריך, ואיפה כל אחד נמצא.</p><p class="price">מ-₪290</p></li>
+      <li><h3>השגת המסמכים</h3><p>מזמינים עותקים רשמיים מהארכיונים בפולין, ליטא, ישראל ועוד, מתרגמים ומכינים תיק מסודר עם הטפסים.</p><p class="price">לפי הצעת מחיר</p></li>
+      <li><h3>הגשה בקונסוליה</h3><p>מגישים בעצמכם עם התיק המוכן. במקרים מורכבים נפנה אתכם לעורך דין.</p><p class="price">אגרות הקונסוליה</p></li>
     </ol>
   </section>
 
