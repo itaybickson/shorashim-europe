@@ -2,80 +2,243 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>תנאי שימוש – שורש אירופאי</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>שורש אירופאי · תנאי שימוש</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Assistant:wght@400;600;700&display=swap">
 <style>
-  body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.7;color:#1d2330;background:#fff}
-  h1{font-size:1.7rem;margin-bottom:.2rem} h2{font-size:1.15rem;margin-top:1.8rem}
-  .muted{color:#5b6475;font-size:.9rem} .en{direction:ltr;text-align:left;border-top:1px solid #ddd;margin-top:2.5rem;padding-top:1rem}
-  a{color:#1a5fb4}
-  @media (prefers-color-scheme:dark){body{background:#14171c;color:#e6e8ec}.muted{color:#a3acbb}a{color:#8ab4f8}}
+/* Layout: a plain legal document in the site's palette, one reading column, numbered clauses. */
+:root{--paper:#eff1ed;--card:#fbfbf9;--ink:#151c19;--muted:#56615c;--rule:#d3d8d1;--accent:#7a1f2f;--accent-ink:#fff;
+  --display:"Frank Ruhl Libre",Georgia,serif;--body:"Assistant","Segoe UI",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#101513;--card:#171e1b;--ink:#e6ebe8;--muted:#9ba8a2;--rule:#2a3430;--accent:#e0798b;--accent-ink:#1b0a0f;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#101513;--card:#171e1b;--ink:#e6ebe8;--muted:#9ba8a2;--rule:#2a3430;--accent:#e0798b;--accent-ink:#1b0a0f;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--body)}
+.wrap{max-width:780px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.brand{font:900 22px/1 var(--display);color:var(--ink);text-decoration:none}
+.lang{font:600 14px/1 var(--body);padding:9px 16px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.lang:hover{border-color:var(--accent)}
+.lang:focus-visible,a:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px}
+h1{font:900 clamp(30px,5vw,42px)/1.15 var(--display);margin:0 0 6px;text-wrap:balance}
+h2{font:700 21px/1.3 var(--display);margin:32px 0 8px}
+p,li{max-width:68ch}
+ul{padding-inline-start:22px;margin:8px 0}
+li{margin-bottom:6px}
+.muted{color:var(--muted);font-size:14px}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;margin-top:18px}
+a{color:var(--accent)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+footer{margin-top:48px;border-top:1px solid var(--rule);padding-top:18px;font-size:14px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<h1>תנאי שימוש – שורש אירופאי</h1>
-<p class="muted">עודכן לאחרונה: 28 בנובמבר 2026</p>
+<div class="wrap">
+  <div class="top"><a class="brand" href="./" id="brand">שורש אירופאי</a><button class="lang" id="lang" type="button">English</button></div>
 
-<h2>1. מה השירות</h2>
-<p>"שורש אירופאי" הוא שירות פרטי שעוזר למשפחות לבדוק אם יש להן סיכוי לקבל אזרחות אירופית מכוח ירושה, למצוא רשומות בארכיונים, ולהכין את המסמכים לבקשה.
-השירות כולל שאלון חינמי בוואטסאפ ובאתר, ושירותים בתשלום: בדיקת תיק, מחקר בארכיונים והכנת חבילת מסמכים.</p>
+<!-- ===================== HEBREW ===================== -->
+<article id="he" lang="he" dir="rtl">
+  <h1>תנאי שימוש</h1>
+  <p class="muted">עודכן לאחרונה: 29 בנובמבר 2026</p>
+  <div class="box"><b>הכי חשוב:</b> אנחנו לא משרד עורכי דין ולא נותנים ייעוץ משפטי. הבדיקות שלנו הן הערכה. רק הרשויות של אותה מדינה מחליטות אם תקבל אזרחות, ואנחנו לא מתחייבים לתוצאה.</div>
 
-<h2>2. זה לא ייעוץ משפטי</h2>
-<ul>
-  <li>אנחנו <strong>לא משרד עורכי דין</strong> ולא גוף ממשלתי, ואין לנו קשר לשגרירויות או לרשויות של מדינות אחרות.</li>
-  <li>תוצאת השאלון ובדיקת התיק הן <strong>הערכה</strong> לפי כללים שפורסמו ולפי המסמכים שנמצאו, ולא חוות דעת משפטית.</li>
-  <li><strong>את ההחלטה על אזרחות מקבלות רק הרשויות</strong> של אותה מדינה. אנחנו לא מתחייבים לתוצאה.</li>
-  <li>במקרים מורכבים נמליץ לפנות לעורך דין. אנחנו לא מקבלים עמלה מעורכי הדין שאנחנו ממליצים עליהם.</li>
-  <li>מותר להגיש בקשה לאזרחות גם לבד, בלי שירות שלנו ובלי עורך דין.</li>
-</ul>
+  <h2>1. כללי</h2>
+  <p>התנאים האלה חלים על השימוש באתר, בשאלון, בבוט ובשירותים של "שורש אירופאי" (להלן: "אנחנו"). השימוש באתר או הזמנת שירות פירושם שקראת את התנאים ואת <a href="privacy.html">מדיניות הפרטיות</a> ומסכים להם. התנאים נכתבו בלשון זכר מטעמי נוחות, ומיועדים לכל המגדרים. פרטי הרישום של העסק יפורסמו כאן עם השלמת הרישום ברשויות המס.</p>
 
-<h2>3. מה מצופה ממך</h2>
-<ul>
-  <li>למסור מידע נכון ומלא, ככל שאתה יודע. הערכה שמבוססת על מידע שגוי עלולה להיות שגויה.</li>
-  <li>למסור מידע רק על בני משפחה שלך, ולמסמכים של אחרים להשיג את הסכמתם כשצריך.</li>
-  <li>לחתום על ייפוי כוח לפני שנפנה לארכיון בשמך.</li>
-  <li>מגיל 18 ומעלה.</li>
-</ul>
+  <h2>2. מה השירות</h2>
+  <ul>
+    <li><b>שאלון חינמי</b> באתר ובוואטסאפ, שנותן הערכה אוטומטית.</li>
+    <li><b>בדיקת תיק בתשלום:</b> מעבר על ענפי המשפחה, ודוח בכתב על הסיכוי, על המסמכים הדרושים ועל המקום שבו כל אחד מהם נמצא.</li>
+    <li><b>השגת מסמכים בתשלום:</b> פנייה לארכיונים, הזמנת עותקים רשמיים, תיאום תרגומים מושבעים והכנת תיק מסודר.</li>
+  </ul>
+  <p>היקף כל שירות בתשלום, המחיר ולוח הזמנים נקבעים מראש, בכתב, לפני שמתחילים לעבוד.</p>
 
-<h2>4. מחירים ותשלום</h2>
-<ul>
-  <li>השאלון חינמי. מחיר כל שירות בתשלום נקבע מראש, בהצעת מחיר בכתב, לפני שמתחילים לעבוד.</li>
-  <li>אגרות של ארכיונים, תרגום נוטריוני או מושבע ומשלוח לא כלולים במחיר, אלא אם נכתב אחרת. הם משולמים לפי העלות בפועל.</li>
-  <li>בשירותי מחקר עשויה להידרש מקדמה לפני הפנייה לארכיונים.</li>
-</ul>
+  <h2>3. זה לא ייעוץ משפטי</h2>
+  <ul>
+    <li>אנחנו לא עורכי דין ולא מייצגים אותך מול רשויות או בתי משפט.</li>
+    <li>תוצאת השאלון היא הערכה סטטיסטית לפי חמש תשובות וכללים שפורסמו. היא עלולה להיות לא מדויקת, ולא מתאימה לכל מקרה.</li>
+    <li>הדוח של בדיקת התיק מתאר את המצב לפי המסמכים והמידע שנמצאו. הוא לא חוות דעת משפטית.</li>
+    <li>חוקי אזרחות משתנים, ויש בהם חריגים רבים. במקרים מורכבים, ובכל ערעור או הליך משפטי, נמליץ לך לפנות לעורך דין. אנחנו לא מקבלים עמלה מעורכי הדין שאנחנו ממליצים עליהם.</li>
+    <li>מותר לך תמיד להגיש בקשה לבד, בלי שירות שלנו ובלי עורך דין.</li>
+  </ul>
 
-<h2>5. ביטול והחזרים</h2>
-<ul>
-  <li>ביטול לפני שהתחלנו לעבוד: החזר מלא.</li>
-  <li>ביטול אחרי שהתחלנו: תשלום רק על העבודה שכבר נעשתה. אגרות שכבר שולמו לארכיונים לא מוחזרות.</li>
-  <li>אם הבדיקה מראה שאין סיכוי, זו עדיין תוצאה של עבודה שנעשתה, והיא לא מזכה בהחזר. נגיד לך את זה מוקדם ככל האפשר, כדי שלא תשלם על שלבים מיותרים.</li>
-  <li>זכויות הביטול לפי חוק הגנת הצרכן חלות במלואן.</li>
-</ul>
+  <h2>4. אין התחייבות לתוצאה</h2>
+  <ul>
+    <li>ההחלטה על אזרחות שייכת רק לרשויות של המדינה הרלוונטית.</li>
+    <li>ארכיונים לפעמים לא מחזיקים רשומה, איבדו אותה או מסרבים למסור אותה.</li>
+    <li>התשלום הוא על העבודה שנעשית, ולא על אישור האזרחות או על מציאת מסמך מסוים. אם הבדיקה מראה שאין סיכוי, זו תוצאה של עבודה שנעשתה. נגיד לך את זה מוקדם ככל האפשר, כדי שלא תשלם על שלבים מיותרים.</li>
+  </ul>
 
-<h2>6. ארכיונים וגורמים אחרים</h2>
-<p>הזמני הטיפול והתשובות של ארכיונים, רשויות ומתרגמים לא בשליטתנו. לפעמים רשומות אבדו או לא קיימות. נעדכן אותך בכל שלב.</p>
+  <h2>5. מה מצופה ממך</h2>
+  <ul>
+    <li>למסור מידע נכון ומלא, ככל שידוע לך, ולעדכן אותנו אם התברר שמשהו שגוי. הערכה שמבוססת על מידע שגוי עלולה להיות שגויה.</li>
+    <li>למסור מידע ומסמכים רק אם מותר לך, ובמידה הנחוצה.</li>
+    <li>לחתום על ייפוי כוח לפני שנפנה לארכיון בשמך, ולמסור הוכחת קרבה משפחתית כשנדרש.</li>
+    <li>לבדוק את התיק לפני שאתה מגיש אותו. האחריות על הבקשה ועל ההגשה היא שלך.</li>
+    <li>השירות מיועד לבני 18 ומעלה.</li>
+  </ul>
 
-<h2>7. אחריות</h2>
-<p>אנחנו עובדים בזהירות ובמקצועיות, אבל לא נהיה אחראים לנזק עקיף, או לנזק שנגרם ממידע שגוי שנמסר לנו או מהחלטה של רשות. בכל מקרה, האחריות שלנו מוגבלת לסכום ששולם לנו עבור השירות.</p>
+  <h2>6. מחירים ותשלום</h2>
+  <ul>
+    <li>השאלון חינמי.</li>
+    <li>המחיר של כל שירות בתשלום נקבע בהצעת מחיר בכתב, לפני תחילת העבודה. המחירים באתר הם מחירי "החל מ".</li>
+    <li>אגרות של ארכיונים ורשויות, תרגום מושבע או נוטריוני ומשלוח לא כלולים במחיר, אלא אם נכתב אחרת. הם משולמים לפי העלות בפועל, ולפעמים מראש.</li>
+    <li>בשירות השגת מסמכים עשויה להידרש מקדמה לפני הפנייה לארכיונים.</li>
+    <li>על כל תשלום תקבל קבלה.</li>
+  </ul>
 
-<h2>8. פרטיות</h2>
-<p>השימוש במידע שלך מוסבר ב<a href="privacy.html">מדיניות הפרטיות</a>. בוואטסאפ, כתבו "הסר" כדי להפסיק הודעות, ו"מחק את המידע שלי" כדי למחוק את המידע.</p>
+  <h2>7. ביטול והחזרים</h2>
+  <ul>
+    <li>אפשר לבטל עסקה לפי <b>חוק הגנת הצרכן, התשמ"א-1981</b>. בעסקה מרחוק (בטלפון, בוואטסאפ או באינטרנט) אפשר לבטל תוך 14 יום מיום העסקה או מיום קבלת הפרטים עליה, לפי המאוחר.</li>
+    <li>אזרחים ותיקים, אנשים עם מוגבלות ועולים חדשים זכאים לתקופת ביטול ארוכה יותר, כפי שקובע החוק.</li>
+    <li>בביטול נחזיר את הכסף, בניכוי דמי ביטול בשיעור 5% מהמחיר או 100 ₪, לפי הנמוך, ובניכוי התמורה על החלק בשירות שכבר ניתן.</li>
+    <li>אגרות ששולמו כבר לארכיונים, לרשויות או למתרגמים בשמך לא מוחזרות, כי שולמו לגורם אחר.</li>
+    <li>ביטול נעשה בהודעה בכתב, בוואטסאפ או במייל: <span class="ltr">shorashimeu@gmail.com</span>.</li>
+    <li>שום דבר בתנאים האלה לא גורע מזכויות שהחוק נותן לך.</li>
+  </ul>
 
-<h2>9. כללי</h2>
-<p>על התנאים חל הדין הישראלי. כל מחלוקת תידון בבתי המשפט בישראל. אם נשנה את התנאים, נעדכן את התאריך בראש הדף.</p>
+  <h2>8. ארכיונים וגורמים אחרים</h2>
+  <p>ארכיונים, רשויות, קונסוליות, מתרגמים ועורכי דין הם גורמים עצמאיים. זמני הטיפול, ההחלטות והאגרות שלהם לא בשליטתנו, ואנחנו לא אחראים להם. נעדכן אותך בכל שלב.</p>
 
-<h2>יצירת קשר</h2>
-<p>shorashimeu@gmail.com</p>
+  <h2>9. אחריות</h2>
+  <ul>
+    <li>אנחנו עובדים בזהירות ובמקצועיות סבירות.</li>
+    <li>ככל שהחוק מתיר, לא נהיה אחראים לנזק עקיף, לאובדן הכנסה או הזדמנות, לנזק שנגרם ממידע שגוי שמסרת, או מהחלטה של רשות או ארכיון.</li>
+    <li>ככל שהחוק מתיר, האחריות הכוללת שלנו מוגבלת לסכום ששילמת לנו על השירות הרלוונטי.</li>
+    <li>ההגבלות האלה לא חלות על נזק שנגרם בכוונה או ברשלנות חמורה, או במקרים שבהם החוק אוסר להגביל אחריות.</li>
+  </ul>
 
-<div class="en">
-<h1>Terms of Use – Shoresh Europai</h1>
-<p class="muted">Last updated: 28 November 2026</p>
-<p><strong>The service.</strong> Shoresh Europai is a private service that helps families check their chances of European citizenship by descent, find archive records, and prepare application documents. The WhatsApp/website questionnaire is free; case checks, archive research and document packages are paid services.</p>
-<p><strong>Not legal advice.</strong> We are not a law firm or a government body. Results are estimates, not legal opinions. Only the authorities of the relevant country decide on citizenship; we do not guarantee any outcome. For complex cases we recommend a lawyer and take no referral fees. You may always apply on your own.</p>
-<p><strong>Your part.</strong> Give accurate information, sign an authorisation before we contact an archive on your behalf, and be 18 or older.</p>
-<p><strong>Fees and refunds.</strong> Prices are agreed in writing before work starts. Archive, translation and postage costs are charged at cost. Cancel before work starts for a full refund; after that you pay only for work done, and archive fees already paid are not refundable. Your rights under Israeli consumer protection law apply.</p>
-<p><strong>Liability.</strong> We are not liable for indirect damage, for results of inaccurate information given to us, or for decisions of authorities. Our liability is limited to the amount paid for the service.</p>
-<p><strong>Privacy.</strong> See our <a href="privacy.html">Privacy Policy</a>. <strong>Law.</strong> Israeli law; courts in Israel. <strong>Contact:</strong> shorashimeu@gmail.com</p>
+  <h2>10. שימוש באתר</h2>
+  <ul>
+    <li>התוכן, העיצוב והשאלון שייכים לנו. מותר להשתמש בהם לשימוש אישי, ואסור להעתיק אותם לשימוש מסחרי בלי רשות.</li>
+    <li>אסור להפעיל על האתר כלים אוטומטיים, לפגוע בו או לנסות לעקוף את האבטחה שלו.</li>
+    <li>קישורים לאתרים אחרים (ארכיונים, מאגרים, רשויות) נועדו לנוחות. אנחנו לא אחראים לתוכן שלהם.</li>
+    <li>ייתכנו תקלות או הפסקות באתר ובבוט.</li>
+  </ul>
+
+  <h2>11. הודעות ושיווק</h2>
+  <p>נשלח לך הודעות שיווקיות רק אם הסכמת לכך במפורש, לפי חוק התקשורת. אפשר להסיר את עצמך בכל עת: כתבו "הסר" בוואטסאפ, או שלחו מייל.</p>
+
+  <h2>12. שינויים בתנאים</h2>
+  <p>אנחנו רשאים לעדכן את התנאים. התאריך בראש הדף יעודכן. שינוי לא יחול על שירות שכבר הוזמן, אלא אם הסכמת לכך.</p>
+
+  <h2>13. דין וסמכות שיפוט</h2>
+  <p>על התנאים חל הדין הישראלי בלבד. מחלוקות יידונו בבתי המשפט המוסמכים בישראל.</p>
+
+  <h2>14. יצירת קשר</h2>
+  <p><span class="ltr">shorashimeu@gmail.com</span> · וואטסאפ <span class="ltr">055-253-4813</span></p>
+</article>
+
+<!-- ===================== ENGLISH ===================== -->
+<article id="en" lang="en" dir="ltr" hidden>
+  <h1>Terms of Use</h1>
+  <p class="muted">Last updated: 29 November 2026</p>
+  <div class="box"><b>Most important:</b> we are not a law firm and we do not give legal advice. Our reviews are estimates. Only the authorities of the relevant country decide whether you receive citizenship, and we do not guarantee any outcome.</div>
+
+  <h2>1. General</h2>
+  <p>These terms apply to the website, the questionnaire, the automated assistant and the services of Shoresh Europai ("we"). By using the website or ordering a service, you confirm that you have read and accept these terms and our <a href="privacy.html">Privacy Policy</a>. Our business registration details will be published here once registration with the tax authorities is complete.</p>
+
+  <h2>2. The service</h2>
+  <ul>
+    <li><b>A free questionnaire</b> on the website and on WhatsApp, giving an automated estimate.</li>
+    <li><b>A paid case review:</b> a review of the family lines and a written report on the chances, the documents needed and where each one is held.</li>
+    <li><b>Paid document retrieval:</b> contacting archives, ordering official copies, arranging sworn translations and preparing an organised file.</li>
+  </ul>
+  <p>The scope, price and timeline of every paid service are agreed in writing before work starts.</p>
+
+  <h2>3. Not legal advice</h2>
+  <ul>
+    <li>We are not lawyers and do not represent you before authorities or courts.</li>
+    <li>The questionnaire result is a statistical estimate based on five answers and published rules. It may be inaccurate and may not fit every case.</li>
+    <li>The case review report describes the situation based on the documents and information found. It is not a legal opinion.</li>
+    <li>Citizenship laws change and have many exceptions. For complex cases, and for any appeal or legal proceeding, we will recommend that you consult a lawyer. We receive no commission from lawyers we recommend.</li>
+    <li>You may always apply on your own, without our service or a lawyer.</li>
+  </ul>
+
+  <h2>4. No guaranteed outcome</h2>
+  <ul>
+    <li>The decision on citizenship belongs only to the authorities of the relevant country.</li>
+    <li>Archives sometimes do not hold a record, have lost it, or refuse to release it.</li>
+    <li>You pay for the work done, not for citizenship being granted or for a particular document being found. If the review shows there is no chance, that is the result of work done. We will tell you as early as possible so you do not pay for unnecessary stages.</li>
+  </ul>
+
+  <h2>5. Your part</h2>
+  <ul>
+    <li>Give information that is true and complete as far as you know, and tell us if something turns out to be wrong. An estimate based on wrong information may be wrong.</li>
+    <li>Share information and documents only where you are allowed to, and only as needed.</li>
+    <li>Sign an authorisation before we contact an archive on your behalf, and provide proof of family relationship when required.</li>
+    <li>Check the file before you submit it. You are responsible for the application and its submission.</li>
+    <li>The service is for people aged 18 and over.</li>
+  </ul>
+
+  <h2>6. Prices and payment</h2>
+  <ul>
+    <li>The questionnaire is free.</li>
+    <li>The price of each paid service is set in a written quote before work starts. Prices on the website are starting prices.</li>
+    <li>Archive and government fees, sworn or notarised translation and postage are not included unless stated. They are charged at cost, sometimes in advance.</li>
+    <li>Document retrieval may require an advance payment before we contact archives.</li>
+    <li>You receive a receipt for every payment.</li>
+  </ul>
+
+  <h2>7. Cancellation and refunds</h2>
+  <ul>
+    <li>You may cancel under Israel's <b>Consumer Protection Law, 5741-1981</b>. For a distance transaction (by phone, WhatsApp or online), you may cancel within 14 days of the transaction or of receiving its details, whichever is later.</li>
+    <li>Senior citizens, people with disabilities and new immigrants are entitled to a longer cancellation period as set by law.</li>
+    <li>On cancellation we refund the price, less a cancellation fee of 5% of the price or ₪100, whichever is lower, and less the value of any part of the service already provided.</li>
+    <li>Fees already paid on your behalf to archives, authorities or translators are not refundable, because they were paid to a third party.</li>
+    <li>Cancel in writing, on WhatsApp or by email: shorashimeu@gmail.com.</li>
+    <li>Nothing in these terms limits your rights under the law.</li>
+  </ul>
+
+  <h2>8. Archives and other parties</h2>
+  <p>Archives, authorities, consulates, translators and lawyers are independent. Their timelines, decisions and fees are outside our control, and we are not responsible for them. We will keep you updated at every stage.</p>
+
+  <h2>9. Liability</h2>
+  <ul>
+    <li>We work with reasonable care and skill.</li>
+    <li>To the extent the law allows, we are not liable for indirect loss, loss of income or opportunity, loss caused by inaccurate information you gave us, or decisions of authorities or archives.</li>
+    <li>To the extent the law allows, our total liability is limited to the amount you paid us for the relevant service.</li>
+    <li>These limits do not apply to harm caused intentionally or by gross negligence, or where the law does not allow liability to be limited.</li>
+  </ul>
+
+  <h2>10. Use of the website</h2>
+  <ul>
+    <li>The content, design and questionnaire belong to us. You may use them personally, but not copy them for commercial use without permission.</li>
+    <li>Do not run automated tools against the website, harm it, or try to bypass its security.</li>
+    <li>Links to other websites (archives, databases, authorities) are for convenience. We are not responsible for their content.</li>
+    <li>The website and assistant may have faults or interruptions.</li>
+  </ul>
+
+  <h2>11. Messages and marketing</h2>
+  <p>We send marketing messages only if you explicitly agreed, under Israel's Communications Law. You can opt out at any time: send "הסר" (stop) on WhatsApp, or email us.</p>
+
+  <h2>12. Changes to these terms</h2>
+  <p>We may update these terms and will update the date at the top. A change does not apply to a service already ordered unless you agree.</p>
+
+  <h2>13. Law and jurisdiction</h2>
+  <p>These terms are governed solely by Israeli law. Disputes will be heard by the competent courts in Israel.</p>
+
+  <h2>14. Contact</h2>
+  <p>shorashimeu@gmail.com · WhatsApp +972 55-253-4813</p>
+</article>
+
+  <footer><a href="./" id="f-home">לדף הבית</a><a href="privacy.html" id="f-priv">מדיניות פרטיות</a><span class="ltr">shorashimeu@gmail.com</span></footer>
 </div>
+<script>
+const L={he:{btn:"English",home:"לדף הבית",priv:"מדיניות פרטיות",brand:"שורש אירופאי",title:"שורש אירופאי · תנאי שימוש"},
+         en:{btn:"עברית",home:"Home",priv:"Privacy Policy",brand:"Shoresh Europai",title:"Shoresh Europai · Terms of Use"}};
+let lang="he";
+try{const s=localStorage.getItem("se-lang");if(s==="en"||s==="he")lang=s;}catch{}
+if(location.hash==="#en")lang="en";
+function apply(){
+  document.documentElement.lang=lang;document.documentElement.dir=lang==="he"?"rtl":"ltr";
+  document.getElementById("he").hidden=lang!=="he";document.getElementById("en").hidden=lang!=="en";
+  const t=L[lang];document.getElementById("lang").textContent=t.btn;document.getElementById("f-home").textContent=t.home;
+  document.getElementById("f-priv").textContent=t.priv;document.getElementById("brand").textContent=t.brand;document.title=t.title;
+}
+document.getElementById("lang").addEventListener("click",()=>{lang=lang==="he"?"en":"he";try{localStorage.setItem("se-lang",lang);}catch{}apply();});
+apply();
+</script>
 </body>
 </html>
