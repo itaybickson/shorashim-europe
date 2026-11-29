@@ -342,7 +342,7 @@ const T = {
     subMid:"יש בסיס, אבל חלק מהתשובות צריך לבדוק קודם.",
     subLow:"ענף המשפחה הזה כנראה לא מזכה. ענף אחר במשפחה אולי כן.",
     sumHead:"היי, עשיתי את הבדיקה באתר של שורש אירופאי:", sumCountry:"מדינה", sumRel:"בן המשפחה", sumLeft:"עזבו",
-    sumLoss:"צבא או אזרחות אחרת לפני 1951", sumLine:"קו דרך אישה לפני 1951", sumRes:"תוצאה", sumEnd:"אשמח לבדיקה לעומק.",
+    sumLoss:"צבא או אזרחות אחרת לפני 1951", sumLine:"אמא העבירה לילד שנולד לפני 1951", sumRes:"תוצאה", sumEnd:"אשמח לבדיקה לעומק.",
     faqTitle:"מה שכולם שואלים",
     f1q:"אני מאבד את האזרחות הישראלית?", f1a:"לא. פולין, ליטא, גרמניה, אוסטריה, רומניה, הונגריה, יוון וצרפת מאפשרות לשמור על האזרחות הישראלית.",
     f2q:"אני חייב עורך דין?", f2a:"לא. מותר להגיש לבד בקונסוליה. אנחנו עוזרים למצוא את המסמכים ולהכין את התיק. אם המקרה מורכב, למשל שירות צבאי לפני 1951, נמליץ לכם על עורך דין, בלי לקבל ממנו עמלה.",
@@ -382,7 +382,7 @@ const T = {
     subMid:"There is a case, but some answers need checking first.",
     subLow:"This family line probably doesn't qualify. Another branch of the family might.",
     sumHead:"Hi, I took the check on the Shoresh Europai website:", sumCountry:"Country", sumRel:"Relative", sumLeft:"Left",
-    sumLoss:"Army or other citizenship before 1951", sumLine:"Line through a woman before 1951", sumRes:"Result", sumEnd:"I'd like an in-depth review.",
+    sumLoss:"Army or other citizenship before 1951", sumLine:"Mother passed it to a child born before 1951", sumRes:"Result", sumEnd:"I'd like an in-depth review.",
     faqTitle:"What everyone asks",
     f1q:"Will I lose my Israeli citizenship?", f1a:"No. Poland, Lithuania, Germany, Austria, Romania, Hungary, Greece and France all let you keep Israeli citizenship.",
     f2q:"Do I need a lawyer?", f2a:"No. You may apply yourself at the consulate. We help find the documents and prepare the file. If your case is complex, for example army service before 1951, we'll recommend a lawyer, and we take no commission from them.",
@@ -414,10 +414,12 @@ const QUESTIONS = [
   { id:"loss", tag:{he:"לפני 1951",en:"Before 1951"}, title:{he:"לפני 1951, האם הם התגייסו לצבא או קיבלו אזרחות אחרת?",en:"Before 1951, did they join an army or take another citizenship?"},
     hint:{he:"למשל ההגנה, צה״ל, הצבא הבריטי, שירות ממשלתי, או התאזרחות בתקופת המנדט.",en:"For example the Haganah, the IDF, the British Army, government service, or naturalisation in Mandate Palestine."},
     options:[["no",{he:"לא",en:"No"},null],["yes",{he:"כן",en:"Yes"},null],["unknown",{he:"לא יודע/ת",en:"I don't know"},null]] },
-  { id:"line", tag:{he:"קו משפחתי",en:"Family line"}, title:{he:"האם הקו אליך עובר דרך אישה שילדה את ילדה לפני 1951?",en:"Does the line to you pass through a woman who had her child before 1951?"},
-    hint:{he:"למשל: אמא של סבתא שלך נולדה באירופה, וסבתא שלך נולדה לפני 1951.",en:"For example: your grandmother's mother was born in Europe, and your grandmother was born before 1951."},
-    options:[["no",{he:"לא",en:"No"},{he:"הקו עובר דרך הגברים, או שהילד נולד ב-1951 ואילך",en:"It goes through the men, or the child was born in 1951 or later"}],
-      ["yes",{he:"כן",en:"Yes"},null],["unknown",{he:"לא בטוח/ה",en:"I'm not sure"},null]] }
+  { id:"line", tag:{he:"איך השורש עבר אליך",en:"How it came down to you"},
+    title:{he:"האם באחד הדורות אמא העבירה את השורש, והילד שלה נולד לפני 1951?",en:"In any generation, did a mother pass the line on to a child born before 1951?"},
+    hint:{he:"לכו מבן המשפחה שנולד באירופה למטה אליכם, דור אחרי דור. עד 1951 אזרחות פולנית עברה רק מהאבא. דוגמה ל״כן״: סבתא נולדה בפולין, ואמא שלך נולדה לה ב-1948.",
+          en:"Go down from the relative born in Europe to you, generation by generation. Until 1951, Polish citizenship passed only through the father. Example of \"yes\": your grandmother was born in Poland, and your mother was born to her in 1948."},
+    options:[["no",{he:"לא",en:"No"},{he:"עבר רק דרך אבות, או שהילד נולד ב-1951 ואילך",en:"It passed only through fathers, or the child was born in 1951 or later"}],
+      ["yes",{he:"כן",en:"Yes"},{he:"אמא העבירה, והילד נולד לפני 1951",en:"A mother passed it on, and the child was born before 1951"}],["unknown",{he:"לא בטוח/ה",en:"I'm not sure"},null]] }
 ];
 
 const R = {
