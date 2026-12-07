@@ -273,7 +273,6 @@ html[lang="en"] .hero h1{letter-spacing:-.02em}
           <fieldset class="consent">
             <legend data-t="cLegend"></legend>
             <label><input type="checkbox" id="c-priv"> <span data-th="cPriv"></span></label>
-            <label><input type="checkbox" id="c-ai"> <span data-t="cAi"></span></label>
             <label><input type="checkbox" id="c-news"> <span data-t="cNews"></span></label>
             <p id="c-err" role="alert" hidden data-t="cErr"></p>
           </fieldset>
@@ -348,9 +347,8 @@ const T = {
     offerP:"שלחו לנו את התשובות, ונחזור אליכם עם הסבר איך אפשר לחפש את המסמכים. הפנייה חינם.",
     waBtn:"שליחת התשובות בוואטסאפ", cLegend:"לפני ששולחים",
     cPriv:'<b>חובה:</b> קראתי את <a href="privacy.html" target="_blank" rel="noopener">מדיניות הפרטיות</a>, ואני מסכים/ה שאיתי ביקסון מ"שורשים אירופה" ישתמש בתשובות שלי, כולל מידע על מוצא המשפחה, כדי לענות לי. המסירה היא מרצוני.',
-    cAi:"לא חובה: אני מסכים/ה שהמידע יוזן גם ל-Claude, כלי AI ששרתיו עשויים להיות בחו״ל. אפשר לבטל בכל עת. הפנייה הראשונה חינם בכל מקרה. אם תזמינו שירות בתשלום, עבודה ידנית בלי AI עשויה לקחת יותר זמן ולעלות יותר, והמחיר ייאמר מראש.",
     cNews:"לא חובה: אני מסכים/ה לקבל עדכונים והצעות בוואטסאפ. אפשר לבטל בכל עת.",
-    cErr:"כדי לשלוח, צריך לסמן את התיבה הראשונה.", sumC:"הסכמות", yes:"כן", no:"לא", sumCP:"פרטיות", sumCA:"שימוש ב-AI", sumCN:"עדכונים", copySum:"העתקת הסיכום", orWrite:"או כתבו לנו לוואטסאפ:",
+    cErr:"כדי לשלוח, צריך לסמן את התיבה הראשונה.", sumC:"הסכמות", yes:"כן", no:"לא", sumCP:"פרטיות", sumCN:"עדכונים", copySum:"העתקת הסיכום", orWrite:"או כתבו לנו לוואטסאפ:",
     draftT:"מייל מוכן לארכיון (באנגלית)", copyDraft:"העתקת המייל", copied:"הועתק", copyFail:"לא הצלחנו להעתיק. סמנו את הטקסט והעתיקו ידנית.",
     legal:"זה מידע כללי ואוטומטי לפי חמש תשובות. הוא לא קובע זכאות, לא ייעוץ משפטי ולא התחייבות לתוצאה. בחוקי אזרחות יש חריגים רבים, ורק הרשויות של אותה מדינה מחליטות. <a href=\"terms.html\">תנאי שימוש</a> · <a href=\"privacy.html\">מדיניות פרטיות</a>",
     restart:"לבדיקה חדשה",
@@ -390,9 +388,8 @@ const T = {
     offerP:"Send us your answers and we will explain how the documents can be searched for. The enquiry is free.",
     waBtn:"Send my answers on WhatsApp", cLegend:"Before you send",
     cPriv:'<b>Required:</b> I have read the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a> and agree that Itay Bickson of Shorashim Europe may use my answers, including information about family origin, to reply to me. Giving it is my choice.',
-    cAi:"Optional: I agree that the information may also be entered into Claude, an AI tool whose servers may be outside Israel. You can withdraw at any time. The first enquiry is free either way. For a paid service, manual work without AI may take longer and cost more, and we will tell you the price in advance.",
     cNews:"Optional: I agree to receive updates and offers on WhatsApp. You can cancel at any time.",
-    cErr:"To send, please tick the first box.", sumC:"Consents", yes:"yes", no:"no", sumCP:"privacy", sumCA:"AI use", sumCN:"updates", copySum:"Copy summary", orWrite:"Or message us on WhatsApp:",
+    cErr:"To send, please tick the first box.", sumC:"Consents", yes:"yes", no:"no", sumCP:"privacy", sumCN:"updates", copySum:"Copy summary", orWrite:"Or message us on WhatsApp:",
     draftT:"Ready-made email to the archive", copyDraft:"Copy email", copied:"Copied", copyFail:"Couldn't copy. Select the text and copy it manually.",
     legal:"This is general, automated information based on five answers. It does not determine eligibility, and is not legal advice or a guaranteed outcome. Citizenship laws have many exceptions, and only that country's authorities decide. <a href=\"terms.html\">Terms of Use</a> · <a href=\"privacy.html\">Privacy Policy</a>",
     restart:"Start a new check",
@@ -668,10 +665,10 @@ function summary(res){
 }
 
 /* The WhatsApp button works only after the privacy box is ticked; the choices are written into the message. */
-const CONSENT_VERSION="2026-12-07";
+const CONSENT_VERSION="2026-12-07b";
 function consentLine(){
   const yn=id=>$(id).checked?t("yes"):t("no");
-  return `${t("sumC")} (${CONSENT_VERSION}): ${t("sumCP")} – ${yn("c-priv")}, ${t("sumCA")} – ${yn("c-ai")}, ${t("sumCN")} – ${yn("c-news")}`;
+  return `${t("sumC")} (${CONSENT_VERSION}): ${t("sumCP")} – ${yn("c-priv")}, ${t("sumCN")} – ${yn("c-news")}`;
 }
 function updateWa(){
   const ok=$("c-priv").checked, a=$("wa");
@@ -679,7 +676,7 @@ function updateWa(){
   a.href=ok?`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(summary(score(answers))+"\n"+consentLine())}`:"#";
   if(ok) $("c-err").hidden=true;
 }
-for(const id of ["c-priv","c-ai","c-news"]) $(id).addEventListener("change",updateWa);
+for(const id of ["c-priv","c-news"]) $(id).addEventListener("change",updateWa);
 $("wa").addEventListener("click",e=>{ if(!$("c-priv").checked){ e.preventDefault(); $("c-err").hidden=false; $("c-priv").focus(); } });
 
 function showResult(scroll){
@@ -703,7 +700,7 @@ async function copyText(text,btn,key){
 }
 $("copysum").addEventListener("click",()=>copyText(summary(score(answers)),$("copysum"),"copySum"));
 $("copydraft").addEventListener("click",()=>copyText($("draft").textContent,$("copydraft"),"copyDraft"));
-$("restart").addEventListener("click",()=>{for(const id of ["c-priv","c-ai","c-news"])$(id).checked=false;$("c-err").hidden=true;for(const k in answers)delete answers[k];step=0;renderQuestion();$("result").hidden=true;$("quiz").hidden=false;
+$("restart").addEventListener("click",()=>{for(const id of ["c-priv","c-news"])$(id).checked=false;$("c-err").hidden=true;for(const k in answers)delete answers[k];step=0;renderQuestion();$("result").hidden=true;$("quiz").hidden=false;
   document.getElementById("check").scrollIntoView({behavior:"smooth",block:"start"});});
 
 applyLang();
