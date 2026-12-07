@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>שורש אירופאי</title>
-<meta name="description" content="בדיקה חינמית ב-5 שאלות: האם ההיסטוריה של המשפחה שלך יכולה להביא לך דרכון אירופי. ואז אנחנו מוצאים את המסמכים בארכיונים.">
-<meta property="og:title" content="שורש אירופאי – בדיקת זכאות לדרכון אירופי">
-<meta property="og:description" content="5 שאלות קצרות, תשובה מיד. פולין, ליטא, גרמניה, אוסטריה, רומניה, הונגריה, יוון וצרפת.">
+<meta name="description" content="חמש שאלות קצרות, ומיד רואים מה כדאי לבדוק על שורשי המשפחה באירופה. מחקר משפחתי ואיתור מסמכים. לא ייעוץ משפטי.">
+<meta property="og:title" content="שורש אירופאי – בדיקה ראשונית לדרכון אירופי">
+<meta property="og:description" content="5 שאלות קצרות, ורואים מה כדאי לבדוק. פולין, ליטא, גרמניה, אוסטריה, רומניה, הונגריה, יוון וצרפת.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -131,7 +131,7 @@ section.block{padding-block:72px}
   animation:press2 .6s cubic-bezier(.2,1.6,.4,1) both}
 @keyframes press2{from{transform:rotate(-9deg) scale(1.4);opacity:0}to{transform:rotate(-9deg) scale(1);opacity:1}}
 .stamp .pct{font:900 46px/1 var(--display);direction:ltr;font-variant-numeric:tabular-nums}
-.stamp .lbl{font:600 12px/1.3 var(--body);margin-top:6px}
+.stamp .lbl{font:700 18px/1.25 var(--display)}
 @media (max-width:480px){.res-top{grid-template-columns:1fr;justify-items:start}}
 .res h3{font-size:20px;margin-bottom:8px}
 .res ul,.res ol{margin:0;padding-inline-start:22px;display:grid;gap:8px}
@@ -257,7 +257,7 @@ html[lang="en"] .hero h1{letter-spacing:-.02em}
 
       <div class="quiz res" id="result" hidden aria-live="polite">
         <div class="res-top">
-          <div class="stamp" id="stamp"><div class="pct" id="pct">0%</div><div class="lbl" id="plabel"></div></div>
+          <div class="stamp" id="stamp"><div class="lbl" id="plabel"></div></div>
           <div style="display:grid;gap:6px;min-width:0">
             <span class="eyebrow" data-t="yourRoute"></span>
             <h2 id="rtitle"></h2>
@@ -328,88 +328,84 @@ const T = {
   he: {
     langBtn:"English", langAria:"Switch to English", brand:"שורש אירופאי", brandAria:"שורש אירופאי – לדף הבית",
     navHow:"איך זה עובד", navFaq:"שאלות נפוצות", navCheck:"לבדיקה",
-    heroEyebrow:"בדיקה חינמית · 5 שאלות · 2 דקות",
+    heroEyebrow:"בדיקה ראשונית חינם · 5 שאלות · 2 דקות",
     heroH1:"סבא או סבתא נולדו באירופה? <em>אולי מחכה לך שם דרכון.</em>",
-    heroLede:"ענו על חמש שאלות וקבלו מיד הערכה, את הסיבות לה, ומה עושים הלאה. ואם יש סיכוי, אנחנו מוצאים את המסמכים בארכיונים.",
+    heroLede:"ענו על חמש שאלות וקבלו מיד רשימה של מה כדאי לבדוק. אחר כך נוכל לעזור לחפש את המסמכים בארכיונים.",
     heroCta:"להתחיל את הבדיקה", heroFine:"שירות פרטי. לא גוף ממשלתי ולא ייעוץ משפטי.",
     recordAria:"דוגמה לרשומת לידה מארכיון בפולין", example:"דוגמה",
     gBirth:"· לידה", gMoshe:"· משה", gFather:"· אב", gMother:"· אם", found:"נמצא",
     countriesAria:"מדינות שאנחנו בודקים",
     cPL:"פולין", cLT:"ליטא", cDE:"גרמניה", cAT:"אוסטריה", cRO:"רומניה", cHU:"הונגריה", cGR:"יוון", cFR:"צרפת",
-    howTitle:"משאלה של שתי דקות ועד תיק מוכן לקונסוליה",
-    s1t:"בדיקה ראשונית", s1p:"חמש שאלות על בן המשפחה שנולד באירופה. התשובה מגיעה מיד, עם הסיבות.", "s1$":"חינם",
-    s2t:"בדיקת תיק", s2p:"עוברים על כל ענפי המשפחה, ומקבלים דוח בכתב: מה הסיכוי, אילו מסמכים צריך, ואיפה כל אחד נמצא.", "s2$":"מ-₪290",
-    s3t:"השגת המסמכים", s3p:"מזמינים עותקים רשמיים מהארכיונים בפולין, ליטא, ישראל ועוד, מתרגמים ומכינים תיק מסודר עם הטפסים.", "s3$":"לפי הצעת מחיר",
-    s4t:"הגשה בקונסוליה", s4p:"מגישים בעצמכם עם התיק המוכן. במקרים מורכבים נפנה אתכם לעורך דין.", "s4$":"אגרות הקונסוליה",
+    howTitle:"משאלה של שתי דקות ועד מסמכים מסודרים",
+    s1t:"בדיקה ראשונית", s1p:"חמש שאלות על בן המשפחה שנולד באירופה. מיד אחריהן תראו מה כדאי לברר.", "s1$":"חינם",
+    s2t:"מיפוי מסמכים", s2p:"עוברים על ענפי המשפחה, ומקבלים דוח בכתב: מה כבר ידוע, אילו מסמכים חסרים ואיפה אפשר לחפש אותם.", "s2$":"מ-₪290",
+    s3t:"השגת המסמכים", s3p:"מזמינים עותקים מארכיונים בפולין, בליטא, בישראל ועוד, מתאמים תרגום ומסדרים את המסמכים.", "s3$":"לפי הצעת מחיר",
+    s4t:"הגשה בקונסוליה", s4p:"ההחלטה אם ואיך להגיש היא שלכם, ומומלץ להתייעץ עם עורך דין. אנחנו לא מגישים ולא מייצגים.", "s4$":"אגרות הקונסוליה",
     qcount:(i,n)=>`שאלה ${i} מתוך ${n}`, back:"חזרה",
     privNote:"התשובות לא נשמרות באתר. הן מגיעות אלינו רק אם תבחרו לשלוח לנו אותן בוואטסאפ.",
-    yourRoute:"המסלול שלך", why:"למה", next:"מה עושים עכשיו",
-    offerT:"רוצים שנבדוק את התיק לעומק?",
-    offerP:"נשמח לעבור על התשובות שלכם, לבדוק מה חסר ולהגיד בדיוק אילו מסמכים צריך ואיפה הם נמצאים. בדיקת תיק מ-₪290.",
-    waBtn:"שליחת התוצאה בוואטסאפ", cLegend:"לפני ששולחים",
+    yourRoute:"מה ראינו בתשובות", why:"מה כדאי לבדוק", next:"מה עושים עכשיו",
+    offerT:"רוצים עזרה בחיפוש?",
+    offerP:"שלחו לנו את התשובות, ונחזור אליכם עם הסבר איך אפשר לחפש את המסמכים. הפנייה חינם.",
+    waBtn:"שליחת התשובות בוואטסאפ", cLegend:"לפני ששולחים",
     cPriv:'<b>חובה:</b> קראתי את <a href="privacy.html" target="_blank" rel="noopener">מדיניות הפרטיות</a>, ואני מסכים/ה שאיתי ביקסון מ"שורש אירופאי" ישתמש בתשובות שלי, כולל מידע על מוצא המשפחה, כדי לענות לי. המסירה היא מרצוני.',
     cAi:"לא חובה: אני מסכים/ה שהמידע יוזן גם ל-Claude, כלי AI ששרתיו עשויים להיות בחו״ל. אפשר לבטל בכל עת. הפנייה הראשונה חינם בכל מקרה. אם תזמינו שירות בתשלום, עבודה ידנית בלי AI עשויה לקחת יותר זמן ולעלות יותר, והמחיר ייאמר מראש.",
     cNews:"לא חובה: אני מסכים/ה לקבל עדכונים והצעות בוואטסאפ. אפשר לבטל בכל עת.",
     cErr:"כדי לשלוח, צריך לסמן את התיבה הראשונה.", sumC:"הסכמות", yes:"כן", no:"לא", sumCP:"פרטיות", sumCA:"שימוש ב-AI", sumCN:"עדכונים", copySum:"העתקת הסיכום", orWrite:"או כתבו לנו לוואטסאפ:",
     draftT:"מייל מוכן לארכיון (באנגלית)", copyDraft:"העתקת המייל", copied:"הועתק", copyFail:"לא הצלחנו להעתיק. סמנו את הטקסט והעתיקו ידנית.",
-    legal:"זו הערכה אוטומטית לפי חמש תשובות, לפי כללים שנבדקו בנובמבר 2026. זה לא ייעוץ משפטי ולא התחייבות לתוצאה. בחוקי אזרחות יש חריגים רבים, ורק הרשויות של אותה מדינה מחליטות. <a href=\"terms.html\">תנאי שימוש</a> · <a href=\"privacy.html\">מדיניות פרטיות</a>",
+    legal:"זה מידע כללי ואוטומטי לפי חמש תשובות. הוא לא קובע זכאות, לא ייעוץ משפטי ולא התחייבות לתוצאה. בחוקי אזרחות יש חריגים רבים, ורק הרשויות של אותה מדינה מחליטות. <a href=\"terms.html\">תנאי שימוש</a> · <a href=\"privacy.html\">מדיניות פרטיות</a>",
     restart:"לבדיקה חדשה",
-    bandGood:"סיכוי טוב", bandMid:"אפשרי, צריך בדיקה", bandLow:"לא סביר בענף הזה",
-    subGood:"התשובות שלך מתאימות לכללים העיקריים. המסמכים יכריעו.",
-    subMid:"יש בסיס, אבל חלק מהתשובות צריך לבדוק קודם.",
-    subLow:"ענף המשפחה הזה כנראה לא מזכה. ענף אחר במשפחה אולי כן.",
+    bandCheck:"יש מה לבדוק", bandInfo:"חסר מידע", bandOther:"כדאי לבדוק גם ענף אחר",
+    subCheck:"אלה הדברים שכדאי לברר לפני שמוציאים כסף על מסמכים.", subInfo:"כמה פרטים מהמשפחה יעזרו להבין איפה לחפש.", subOther:"עזיבה מוקדמת יכולה להקשות, אבל זה תלוי בפרטים. כדאי לבדוק גם סבא או סבתא אחרים.",
     sumHead:"היי, עשיתי את הבדיקה באתר של שורש אירופאי:", sumCountry:"מדינה", sumRel:"בן המשפחה", sumLeft:"עזבו",
-    sumLoss:"צבא או אזרחות אחרת לפני 1951", sumLine:"אמא העבירה לילד שנולד לפני 1951", sumRes:"תוצאה", sumEnd:"אשמח לבדיקה לעומק.",
+    sumLoss:"צבא או אזרחות אחרת לפני 1951", sumLine:"אמא העבירה לילד שנולד לפני 1951", sumRes:"תוצאה", sumEnd:"אשמח לשמוע איך אפשר לחפש את המסמכים.",
     faqTitle:"מה שכולם שואלים",
-    f1q:"אני מאבד את האזרחות הישראלית?", f1a:"לא. פולין, ליטא, גרמניה, אוסטריה, רומניה, הונגריה, יוון וצרפת מאפשרות לשמור על האזרחות הישראלית.",
-    f2q:"אני חייב עורך דין?", f2a:"לא. מותר להגיש לבד בקונסוליה. אנחנו עוזרים למצוא את המסמכים ולהכין את התיק. אם המקרה מורכב, למשל שירות צבאי לפני 1951, נמליץ לכם על עורך דין, בלי לקבל ממנו עמלה.",
+    f1q:"אני מאבד את האזרחות הישראלית?", f1a:"בדרך כלל לא, אבל זה תלוי במדינה ובמקרה. בליטא, למשל, יש תנאים לאזרחות כפולה. כדאי לוודא לפני שמגישים.",
+    f2q:"אני חייב עורך דין?", f2a:"לא תמיד. במדינות רבות אפשר להגיש לבד. אנחנו עוזרים רק במחקר ובמסמכים. לשאלה אם אתם זכאים ואיך להגיש, פנו לעורך דין. אנחנו לא מקבלים עמלה על המלצה.",
     f3q:"כמה זמן זה לוקח?", f3a:"חיפוש המסמכים לוקח בדרך כלל שבועות עד כמה חודשים. אחרי ההגשה, פולין למשל עונה בדרך כלל אחרי שנה עד שלוש שנים, ואז מוציאים דרכון.",
     f4q:"מה אם אין לנו שום מסמך בבית?", f4a:"זה המצב הנפוץ. רוב המסמכים נמצאים בארכיונים: רשומות לידה ונישואין באירופה, ותיקי עלייה והתאזרחות בארכיון המדינה ובארכיון הציוני. מספיק לדעת שם, עיר ושנה בערך.",
-    f5q:"הסבא שירת בצה״ל או בהגנה. זה סוף הסיפור?", f5a:"לא תמיד. אם הילד נולד לפני השירות, או אם יש ענף אחר במשפחה, ייתכן שעדיין יש מסלול. בגלל זה כדאי לבדוק את כל ארבעת הסבים והסבתות.",
+    f5q:"הסבא שירת בצה״ל או בהגנה. זה סוף הסיפור?", f5a:"לא בהכרח. זה תלוי במדינה, בתאריכים ובתפקיד, והשירות יכול להשפיע גם על הילדים. כדאי לברר מתי שירת ומה היה תפקידו, ולשאול עורך דין.",
     footer:"© 2026 שורש אירופאי · שירות פרטי, לא גוף ממשלתי ולא ייעוץ משפטי", privacy:"מדיניות פרטיות", terms:"תנאי שימוש",
     docTitle:"שורש אירופאי"
   },
   en: {
     langBtn:"עברית", langAria:"החלפה לעברית", brand:"Shoresh Europai", brandAria:"Shoresh Europai – home",
     navHow:"How it works", navFaq:"FAQ", navCheck:"Check now",
-    heroEyebrow:"Free check · 5 questions · 2 minutes",
+    heroEyebrow:"Free first check · 5 questions · 2 minutes",
     heroH1:"Grandparents born in Europe? <em>A passport may be waiting for you there.</em>",
-    heroLede:"Answer five questions and get an instant estimate, the reasons behind it, and what to do next. If there's a chance, we find the documents in the archives.",
+    heroLede:"Answer five questions and get an instant list of what is worth checking. Then we can help look for the documents in the archives.",
     heroCta:"Start the check", heroFine:"A private service. Not a government body and not legal advice.",
     recordAria:"Example of a birth record from a Polish archive", example:"Example",
     gBirth:"· birth", gMoshe:"· Moshe", gFather:"· father", gMother:"· mother", found:"FOUND",
     countriesAria:"Countries we check",
     cPL:"Poland", cLT:"Lithuania", cDE:"Germany", cAT:"Austria", cRO:"Romania", cHU:"Hungary", cGR:"Greece", cFR:"France",
-    howTitle:"From a two-minute check to a file ready for the consulate",
-    s1t:"Initial check", s1p:"Five questions about the relative who was born in Europe. You get the answer straight away, with the reasons.", "s1$":"Free",
-    s2t:"Case review", s2p:"We go through every family line and send you a written report: your chances, which documents you need, and where each one is held.", "s2$":"From ₪290",
-    s3t:"Getting the documents", s3p:"We order official copies from archives in Poland, Lithuania, Israel and more, arrange translations and prepare an organised file with the forms.", "s3$":"By quote",
-    s4t:"Applying at the consulate", s4p:"You apply yourself with the ready file. For complex cases we refer you to a lawyer.", "s4$":"Consulate fees",
+    howTitle:"From a two-minute check to organised documents",
+    s1t:"Initial check", s1p:"Five questions about the relative who was born in Europe. You then see what is worth finding out.", "s1$":"Free",
+    s2t:"Document review", s2p:"We go through the family lines and send you a written report: what is already known, which documents are missing and where to look for them.", "s2$":"From ₪290",
+    s3t:"Getting the documents", s3p:"We order copies from archives in Poland, Lithuania, Israel and more, arrange translations and organise the documents.", "s3$":"By quote",
+    s4t:"Applying at the consulate", s4p:"Whether and how to apply is your decision, and we recommend consulting a lawyer. We do not file or represent.", "s4$":"Consulate fees",
     qcount:(i,n)=>`Question ${i} of ${n}`, back:"Back",
     privNote:"Your answers are not stored on this website. They reach us only if you choose to send them to us on WhatsApp.",
-    yourRoute:"Your route", why:"Why", next:"What to do next",
-    offerT:"Want us to review your case in depth?",
-    offerP:"We'll go through your answers, check what's missing and tell you exactly which documents you need and where they are. Case review from ₪290.",
-    waBtn:"Send my result on WhatsApp", cLegend:"Before you send",
+    yourRoute:"What your answers show", why:"What is worth checking", next:"What to do next",
+    offerT:"Want help with the search?",
+    offerP:"Send us your answers and we will explain how the documents can be searched for. The enquiry is free.",
+    waBtn:"Send my answers on WhatsApp", cLegend:"Before you send",
     cPriv:'<b>Required:</b> I have read the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a> and agree that Itay Bickson of Shoresh Europai may use my answers, including information about family origin, to reply to me. Giving it is my choice.',
     cAi:"Optional: I agree that the information may also be entered into Claude, an AI tool whose servers may be outside Israel. You can withdraw at any time. The first enquiry is free either way. For a paid service, manual work without AI may take longer and cost more, and we will tell you the price in advance.",
     cNews:"Optional: I agree to receive updates and offers on WhatsApp. You can cancel at any time.",
     cErr:"To send, please tick the first box.", sumC:"Consents", yes:"yes", no:"no", sumCP:"privacy", sumCA:"AI use", sumCN:"updates", copySum:"Copy summary", orWrite:"Or message us on WhatsApp:",
     draftT:"Ready-made email to the archive", copyDraft:"Copy email", copied:"Copied", copyFail:"Couldn't copy. Select the text and copy it manually.",
-    legal:"This is an automated estimate from five answers, using rules checked in November 2026. It is not legal advice and not a guaranteed outcome. Citizenship laws have many exceptions, and only that country's authorities decide. <a href=\"terms.html\">Terms of Use</a> · <a href=\"privacy.html\">Privacy Policy</a>",
+    legal:"This is general, automated information based on five answers. It does not determine eligibility, and is not legal advice or a guaranteed outcome. Citizenship laws have many exceptions, and only that country's authorities decide. <a href=\"terms.html\">Terms of Use</a> · <a href=\"privacy.html\">Privacy Policy</a>",
     restart:"Start a new check",
-    bandGood:"Good chance", bandMid:"Possible, needs checking", bandLow:"Unlikely on this line",
-    subGood:"Your answers fit the main rules. The documents will decide.",
-    subMid:"There is a case, but some answers need checking first.",
-    subLow:"This family line probably doesn't qualify. Another branch of the family might.",
+    bandCheck:"Worth checking", bandInfo:"More information needed", bandOther:"Check another family line too",
+    subCheck:"These are the things to find out before spending money on documents.", subInfo:"A few family details will help show where to look.", subOther:"An early departure can make things harder, but it depends on the details. Check your other grandparents too.",
     sumHead:"Hi, I took the check on the Shoresh Europai website:", sumCountry:"Country", sumRel:"Relative", sumLeft:"Left",
-    sumLoss:"Army or other citizenship before 1951", sumLine:"Mother passed it to a child born before 1951", sumRes:"Result", sumEnd:"I'd like an in-depth review.",
+    sumLoss:"Army or other citizenship before 1951", sumLine:"Mother passed it to a child born before 1951", sumRes:"Result", sumEnd:"I'd like to hear how the documents can be searched for.",
     faqTitle:"What everyone asks",
-    f1q:"Will I lose my Israeli citizenship?", f1a:"No. Poland, Lithuania, Germany, Austria, Romania, Hungary, Greece and France all let you keep Israeli citizenship.",
-    f2q:"Do I need a lawyer?", f2a:"No. You may apply yourself at the consulate. We help find the documents and prepare the file. If your case is complex, for example army service before 1951, we'll recommend a lawyer, and we take no commission from them.",
+    f1q:"Will I lose my Israeli citizenship?", f1a:"Usually not, but it depends on the country and the case. Lithuania, for example, has conditions for dual citizenship. Make sure before you apply.",
+    f2q:"Do I need a lawyer?", f2a:"Not always. In many countries you may apply yourself. We help only with research and documents. For whether you are eligible and how to apply, ask a lawyer. We take no commission for recommendations.",
     f3q:"How long does it take?", f3a:"Finding the documents usually takes weeks to a few months. After you apply, Poland for example usually answers within one to three years, and then you get a passport.",
     f4q:"What if we have no documents at home?", f4a:"That's the usual situation. Most documents are in archives: birth and marriage records in Europe, and immigration and naturalisation files in the Israel State Archives and the Central Zionist Archives. A name, a town and a rough year are enough to start.",
-    f5q:"My grandfather served in the IDF or the Haganah. Is that the end?", f5a:"Not always. If the child was born before the service, or another branch of the family qualifies, there may still be a route. That's why it's worth checking all four grandparents.",
+    f5q:"My grandfather served in the IDF or the Haganah. Is that the end?", f5a:"Not necessarily. It depends on the country, the dates and the role, and service can also affect the children. Find out when he served and in what role, and ask a lawyer.",
     footer:"© 2026 Shoresh Europai · A private service, not a government body and not legal advice", privacy:"Privacy Policy", terms:"Terms of Use",
     docTitle:"Shoresh Europai"
   }
@@ -437,115 +433,161 @@ const QUESTIONS = [
     options:[["no",{he:"לא",en:"No"},null],["yes",{he:"כן",en:"Yes"},null],["unknown",{he:"לא יודע/ת",en:"I don't know"},null]] },
   { id:"line", tag:{he:"איך השורש עבר אליך",en:"How it came down to you"},
     title:{he:"האם באחד הדורות אמא העבירה את השורש, והילד שלה נולד לפני 1951?",en:"In any generation, did a mother pass the line on to a child born before 1951?"},
-    hint:{he:"לכו מבן המשפחה שנולד באירופה למטה אליכם, דור אחרי דור. עד 1951 אזרחות פולנית עברה רק מהאבא. דוגמה ל״כן״: סבתא נולדה בפולין, ואמא שלך נולדה לה ב-1948.",
-          en:"Go down from the relative born in Europe to you, generation by generation. Until 1951, Polish citizenship passed only through the father. Example of \"yes\": your grandmother was born in Poland, and your mother was born to her in 1948."},
+    hint:{he:"לכו מבן המשפחה שנולד באירופה למטה אליכם, דור אחרי דור. בפולין, למשל, עד 1951 האזרחות עברה בדרך כלל מהאב. דוגמה ל״כן״: סבתא נולדה בפולין, ואמא שלך נולדה לה ב-1948.",
+          en:"Go down from the relative born in Europe to you, generation by generation. In Poland, for example, until 1951 citizenship usually passed through the father. Example of \"yes\": your grandmother was born in Poland, and your mother was born to her in 1948."},
     options:[["no",{he:"לא",en:"No"},{he:"עבר רק דרך אבות, או שהילד נולד ב-1951 ואילך",en:"It passed only through fathers, or the child was born in 1951 or later"}],
       ["yes",{he:"כן",en:"Yes"},{he:"אמא העבירה, והילד נולד לפני 1951",en:"A mother passed it on, and the child was born before 1951"}],["unknown",{he:"לא בטוח/ה",en:"I'm not sure"},null]] }
 ];
 
-const R = {
-  routePoland:{he:"אזרחות פולנית מכוח ירושה",en:"Polish citizenship by descent"},
-  routeLith:{he:"השבת אזרחות ליטאית",en:"Lithuanian citizenship reinstatement"},
-  routeGer:{he:"אזרחות גרמנית או אוסטרית לצאצאי נרדפי הנאצים",en:"German or Austrian citizenship for descendants of Nazi persecution"},
-  routeOther:{he:"אין מסלול ירושה נפוץ",en:"No common descent route"},
-  routeRo:{he:"השבת אזרחות רומנית (סעיף 11)",en:"Romanian citizenship reacquisition (Article 11)"},
-  routeHu:{he:"התאזרחות מקוצרת בהונגריה",en:"Hungarian simplified naturalisation"},
-  routeGr:{he:"אזרחות יוונית מכוח ירושה",en:"Greek citizenship by descent"},
-  routeFr:{he:"אזרחות צרפתית מכוח הורה צרפתי",en:"French citizenship through a French parent"},
-  routeUnknown:{he:"קודם צריך לברר מאיפה הם הגיעו",en:"First find out where they came from"},
-  roOk:{he:"יהודים שעזבו את רומניה איבדו בדרך כלל את האזרחות, לעתים קרובות בעל כורחם. מי שאיבד אותה, וצאצאיו עד דור הנינים, יכולים לבקש אותה בחזרה ולשמור על האזרחות הישראלית.",en:"Jews who left Romania usually lost their citizenship, often against their will. People who lost it, and their descendants down to great-grandchildren, can apply to get it back and keep Israeli citizenship."},
-  roPre1920:{he:"רוב יהודי רומניה קיבלו אזרחות רק אחרי 1919. מי שעזב לפני כן כנראה לא היה אזרח רומני.",en:"Most Romanian Jews only became citizens after 1919. Someone who left before then probably was never a Romanian citizen."},
-  roFar:{he:"המסלול הרומני מגיע רק עד דור הנינים. דור רחוק יותר לא נכלל.",en:"The Romanian route only reaches great-grandchildren. Further generations are not covered."},
-  huOk:{he:"צאצאים של אזרח הונגרי יכולים להתאזרח בלי לגור בהונגריה, ואפשר לשמור על האזרחות הישראלית.",en:"Descendants of a Hungarian citizen can naturalise without living in Hungary, and can keep Israeli citizenship."},
-  huLang:{he:"התנאי העיקרי: צריך לדבר הונגרית ברמת שיחה. בלי זה הבקשה נדחית.",en:"The main condition: you must speak Hungarian at a conversational level. Without it the application fails."},
-  grOk:{he:"יוון השיבה אזרחות ליהודים שעזבו במהלך מלחמת העולם השנייה או אחריה, ומאז 2017 גם לצאצאיהם.",en:"Greece restored citizenship to Jews who left during or after World War II, and since 2017 to their descendants."},
-  grEarly:{he:"מי שעזב לפני המלחמה לא נכלל בחוקים המיוחדים, והמקרה תלוי בכללי הירושה הרגילים ובכך שהמשפחה רשומה במרשם העירוני ביוון.",en:"People who left before the war are not covered by the special laws; the case depends on the normal descent rules and on the family's registration in the Greek municipal rolls."},
-  grLine:{he:"לפני 1984, אזרחות יוונית עברה בעיקר דרך האב. דרך האם יש מסלול מוגבל של הצהרה.",en:"Before 1984, Greek citizenship passed mainly through the father. Through the mother there is a limited declaration route."},
-  frOk:{he:"מי שהיה אזרח צרפתי נשאר צרפתי גם אחרי העלייה, וילדיו צרפתים מלידה, גם אם נולדו בישראל.",en:"A French citizen stays French after moving to Israel, and their children are French from birth, even if born in Israel."},
-  frBorn:{he:"לידה בצרפת לבד לא מספיקה: האב הקדמון היה צרפתי רק אם אחד מהוריו היה צרפתי, או אם התאזרח.",en:"Being born in France is not enough: the ancestor was French only if a parent was French, or if they naturalised."},
-  frOld:{he:"אם המשפחה גרה מחוץ לצרפת יותר מ-50 שנה ולא השתמשה באזרחות (דרכון, רישום בקונסוליה), הצאצאים עלולים לאבד את הזכות.",en:"If the family has lived outside France for over 50 years without using the citizenship (passport, consular registration), descendants may lose the right."},
-  plPre1920:{he:"הם עזבו לפני 1920, כשחוק האזרחות הראשון של פולין נכנס לתוקף, ולכן כנראה מעולם לא היו אזרחים פולנים.",en:"They left before 1920, when Poland's first citizenship law began, so they most likely never became Polish citizens."},
-  plLived:{he:"הם חיו בפולין אחרי 1920, ולכן כנראה היו אזרחים פולנים.",en:"They lived in Poland after 1920, so they were very likely Polish citizens."},
-  pl1951:{he:"אחרי 1951, אזרחות ישראלית או שירות בצה״ל לבד לא ביטלו את האזרחות הפולנית. אבל רבים שעלו ב-1956 ואילך ביקשו היתר להחליף אזרחות או יצאו עם תעודת מעבר חד-כיוונית (1958–1984). אם כן, פונים להשבת אזרחות. אם לא, ייתכן שהאזרחות נשמרה. את זה בודקים בתיק ההגירה.",en:"After 1951, Israeli citizenship or IDF service alone did not end Polish citizenship. But many who left from 1956 on asked for permission to change citizenship or left on a one-way travel document (1958-1984). If so, the route is restoration. If not, citizenship may have been kept. The emigration file shows which."},
-  pl4950:{he:"עלייה לישראל ב-1949–1950 הייתה בדרך כלל כרוכה בחתימה על ויתור על האזרחות הפולנית. במקרה כזה המסלול הוא השבת אזרחות, ורק מי שוויתר בעצמו, אם הוא בחיים, יכול לבקש אותה. מי שעזב ב-1946–1948 בדרך כלל לא חתם על ויתור.",en:"Leaving for Israel in 1949-1950 usually meant signing a renunciation of Polish citizenship. Then the route is restoration, which only the person who renounced can request, if alive. People who left in 1946-1948 usually did not sign one."},
-  plLeftUnknown:{he:"תאריך העזיבה מכריע הרבה. כדאי לברר בערך מתי הם עזבו.",en:"The departure date decides a lot. Find out roughly when they left."},
-  plLossYes:{he:"שירות צבאי (ההגנה, צה״ל, הצבא הבריטי), שירות ממשלתי, או אזרחות אחרת לפני 19 בינואר 1951 ביטלו בדרך כלל את האזרחות הפולנית. ילד שנולד אחרי זה לא ירש אותה. ילד שנולד לפני כן אולי כן.",en:"Army service (Haganah, IDF, British Army), state service, or another citizenship before 19 January 1951 usually ended Polish citizenship. A child born after that did not inherit it; a child born before may have."},
-  plLossUnknown:{he:"רבים שהגיעו לארץ ישראל לפני 1951 התאזרחו בתקופת המנדט או שירתו בהגנה או בצה״ל, מה שבדרך כלל ביטל את האזרחות הפולנית. את זה כדאי לבדוק קודם.",en:"Many people who reached Mandate Palestine before 1951 were naturalised or served in the Haganah or IDF, which usually ended Polish citizenship. Check this first."},
-  plLossNo:{he:"בלי שירות צבאי ובלי אזרחות אחרת לפני 1951, זה המקרה החזק ביותר.",en:"No army service or other citizenship before 1951 is the strongest case."},
-  plLineYes:{he:"לפני 1951, אזרחות פולנית עברה רק דרך האב (אלא אם ההורים לא היו נשואים).",en:"Before 1951, Polish citizenship passed only through the father (unless the parents were not married)."},
-  ltPre1920:{he:"האזרחות הליטאית מתחילה במדינה של 1918. מי שעזב לפני כן בדרך כלל לא החזיק בה.",en:"Lithuania's citizenship starts with the 1918 state. Someone who left before then usually never held it."},
-  ltOk:{he:"מי שהיה אזרח ליטאי לפני יוני 1940, וצאצאיו, יכולים להשיב את האזרחות בלי קשר לסיבת העזיבה, אם עזבו לפני 11 במרץ 1990.",en:"People who were Lithuanian citizens before June 1940, and their descendants, can reinstate citizenship whatever the reason they left, if they left before 11 March 1990."},
-  ltLoss:{he:"שירות צבאי או אזרחות אחרת חשובים פחות בליטא מאשר בפולין, אבל כדאי שעורך דין יבדוק.",en:"Army service or another citizenship matters less for Lithuania than for Poland, but a lawyer should still check it."},
-  ltVilna:{he:"שימו לב: וילנה הייתה חלק מפולין בין 1922 ל-1939. משפחה מווילנה באותן שנים בדרך כלל מתאימה למסלול הפולני, לא לליטאי.",en:"Note: Vilnius (Wilno) was part of Poland from 1922 to 1939. A family from Vilnius in those years usually has a Polish case, not a Lithuanian one."},
-  deOk:{he:"גרמניה ואוסטריה משיבות אזרחות לצאצאי מי שנרדפו על ידי הנאצים ועזבו או איבדו את אזרחותם, בעיקר בין 1933 ל-1945.",en:"Germany and Austria restore citizenship to descendants of people persecuted by the Nazis who left or lost their citizenship, mostly between 1933 and 1945."},
-  deUnknown:{he:"העובדה המכרעת היא האם הם נרדפו ועזבו בין 1933 ל-1945.",en:"The key fact is whether they were persecuted and left between 1933 and 1945."},
-  deNo:{he:"המסלול העיקרי מיועד למי שנרדף ונאלץ לעזוב בין 1933 ל-1945. עזיבה בזמן אחר כמעט אף פעם לא מזכה.",en:"The main route covers people persecuted and forced out between 1933 and 1945. Leaving at another time rarely qualifies."},
-  otherNo:{he:"לאוקראינה, רוסיה, לטביה, בלארוס ויוגוסלביה לשעבר אין מסלול ירושה מעשי לישראלים. המסלולים הספרדי והפורטוגלי לצאצאי מגורשי ספרד נסגרו.",en:"Ukraine, Russia, Latvia, Belarus and the former Yugoslavia have no practical descent route for Israelis. The Spanish and Portuguese Sephardic routes have closed."},
-  otherBranch:{he:"כדאי לבדוק את הענפים האחרים במשפחה: מספיק אב קדמון אחד מפולין, ליטא, גרמניה או אוסטריה.",en:"Check the other branches of your family: one ancestor from Poland, Lithuania, Germany or Austria is enough."},
-  unknownWhere:{he:"הכל תלוי במדינה ובעיר. שאלו קרובים מבוגרים, או הסתכלו בתעודות זהות ישנות, כתובות ומצבות, שלעתים קרובות מציינות את העיר.",en:"Everything depends on the country and town. Ask older relatives, or look at old ID cards, ketubot and gravestones, which often name the town."},
-  deep:{he:"חזרה עד דור הסבא רבא פירושה יותר מסמכים למצוא, אחד לכל דור.",en:"Going back to a great-grandparent means more documents to find, one for each generation."},
-  sCollect:{he:"אספו מה שיש במשפחה: דרכונים ישנים, תעודות עולה, כתובות, תעודות זהות ותמונות של מצבות. הם מציינים שמות הורים וערים.",en:"Collect what the family has: old passports, immigration certificates, ketubot, ID cards and photos of gravestones. They name parents and towns."},
-  sPl1:{he:"חפשו במאגרים החינמיים JRI-Poland ו-JewishGen את רשומת הלידה או הנישואין, ובמאגר השמות של יד ושם את קרובי המשפחה.",en:"Search the free indexes JRI-Poland and JewishGen for the birth or marriage record, and Yad Vashem's names database for relatives."},
-  sPl2:{he:"מצאו הוכחה שהיו פולנים אחרי 1920: דרכון פולני, תיק בקשת דרכון או רשימות בוחרים (szukajwarchiwach.gov.pl).",en:"Find proof they were Polish after 1920: a Polish passport, a passport application file or voter lists (szukajwarchiwach.gov.pl)."},
-  sPl3:{he:"אם הם הגיעו לארץ ישראל לפני 1951, בקשו מארכיון המדינה את תיק ההתאזרחות שלהם. הוא מראה אם ומתי האזרחות אבדה.",en:"If they came to Mandate Palestine before 1951, ask the Israel State Archives for their naturalisation file. It shows whether and when citizenship was lost."},
-  sPl4:{he:"מגישים דרך הקונסוליה הפולנית בתל אביב. צפו לשנה עד שלוש שנים, ואחר כך הדרכון.",en:"Apply through the Polish consulate in Tel Aviv. Expect one to three years, then the passport."},
-  sLt1:{he:"חפשו ב-LitvakSIG וב-JewishGen. הארכיונים בליטא (LVIA לספרים הישנים, LCVA לדרכונים של 1918–1940) מחזיקים את המקור.",en:"Search LitvakSIG and JewishGen. The Lithuanian archives (LVIA for older books, LCVA for 1918-1940 passports) hold the originals."},
-  sLt2:{he:"מצאו הוכחה לאזרחות ליטאית לפני יוני 1940, כמו דרכון ליטאי מבין המלחמות.",en:"Find proof of Lithuanian citizenship before June 1940, such as an interwar Lithuanian passport."},
-  sLt3:{he:"מגישים דרך שגרירות ליטא או מחלקת ההגירה.",en:"Apply through the Lithuanian embassy or the Migration Department."},
-  sDe1:{he:"מצאו הוכחה למגורים או אזרחות בגרמניה או אוסטריה, ולרדיפה או בריחה (רשומות הגירה, ארכיון ארולסן, יד ושם).",en:"Find proof of German or Austrian residence or citizenship, and of persecution or flight (emigration records, Arolsen Archives, Yad Vashem)."},
-  sDe2:{he:"מגישים דרך שגרירות גרמניה או אוסטריה בתל אביב. לשתיהן יש טפסים מיוחדים לצאצאי נרדפים.",en:"Apply through the German or Austrian embassy in Tel Aviv. Both have special forms for descendants of persecuted people."},
-  sRo1:{he:"מצאו הוכחה שהאב הקדמון היה אזרח רומני: תעודת לידה רומנית, דרכון או תעודת זהות רומנית ישנה, או מסמך היציאה מרומניה.",en:"Find proof the ancestor was a Romanian citizen: a Romanian birth certificate, an old Romanian passport or ID, or the exit papers from Romania."},
-  sRo2:{he:"מגישים לרשות הלאומית לאזרחות של רומניה (ANC), דרך שגרירות רומניה בתל אביב. התהליך לוקח כמה שנים.",en:"Apply to Romania's National Authority for Citizenship (ANC) through the Romanian embassy in Tel Aviv. It takes several years."},
-  sHu1:{he:"מצאו את רשומת הלידה או הנישואין ההונגרית של האב הקדמון (ארכיונים בהונגריה, FamilySearch, JewishGen).",en:"Find the ancestor's Hungarian birth or marriage record (Hungarian archives, FamilySearch, JewishGen)."},
-  sHu2:{he:"אם אתם לא מדברים הונגרית, התחילו ללמוד. מגישים בשגרירות הונגריה בתל אביב, כולל ראיון בהונגרית.",en:"If you don't speak Hungarian, start learning. Apply at the Hungarian embassy in Tel Aviv, including an interview in Hungarian."},
-  sGr1:{he:"מצאו את רישום המשפחה במרשם העירוני ביוון או ברשומות הקהילה היהודית (למשל בסלוניקי).",en:"Find the family's entry in the Greek municipal rolls or the Jewish community's records (for example in Thessaloniki)."},
-  sGr2:{he:"פנו לקונסוליה היוונית או לעורך דין יווני: הכללים תלויים בשנת העזיבה ובקו המשפחתי.",en:"Contact the Greek consulate or a Greek lawyer: the rules depend on the year of departure and the family line."},
-  sFr1:{he:"בדקו אם האב הקדמון היה צרפתי: דרכון או תעודת זהות צרפתית, רישום בקונסוליה, או תעודת לידה צרפתית עם הערות.",en:"Check whether the ancestor was French: a French passport or ID, consular registration, or a French birth certificate with annotations."},
-  sFr2:{he:"מבקשים תעודת אזרחות צרפתית (certificat de nationalité) ורישום הלידות בקונסוליה הצרפתית.",en:"Request a certificate of French nationality (certificat de nationalité) and register the births at the French consulate."},
-  sOther:{he:"עשו את הבדיקה שוב עבור המשפחות של הסבים והסבתות האחרים.",en:"Repeat this check for your other grandparents' families."},
-  sUnknown:{he:"שאלו קרובים מאיזו עיר המשפחה הגיעה, ואז עשו את הבדיקה שוב.",en:"Ask relatives which town the family came from, then take this check again."},
-  sLawyer:{he:"לפני שמשלמים על משהו, כדאי שעורך דין לאזרחות של אותה מדינה יאשר את המקרה.",en:"Before paying for anything, have a citizenship lawyer of that country confirm your case."}
+/* General information only: no score, no eligibility verdict. */
+const CHECKS = {
+ "poland": [
+  {
+   "he": "אם בן המשפחה היה אזרח פולני, ולא רק נולד שם",
+   "en": "Whether the relative was a Polish citizen, not just born there"
+  },
+  {
+   "he": "אם לפני 1951 היה שירות בצבא, תפקיד ציבורי או אזרחות אחרת, ובאילו תאריכים",
+   "en": "Whether there was army service, a public post or another citizenship before 1951, and on what dates"
+  },
+  {
+   "he": "איך האזרחות עברה בכל דור: שנת לידה, נישואי ההורים ואם עברה דרך אב או אם",
+   "en": "How citizenship passed in each generation: birth year, parents' marriage, and whether through the father or mother"
+  }
+ ],
+ "lithuania": [
+  {
+   "he": "אם יש מסמך שמראה אזרחות ליטאית לפני יוני 1940",
+   "en": "Whether a document shows Lithuanian citizenship before June 1940"
+  },
+  {
+   "he": "מתי, לאן ומאיזה מקום עזבו. הכללים והפסיקה השתנו לאחרונה, ולכן צריך לבדוק את המצב העדכני",
+   "en": "When, where to and from which place they left. Rules and case law changed recently, so check the current position"
+  },
+  {
+   "he": "אם המשפחה מאזור וילנה, שם הבדיקה שונה",
+   "en": "Whether the family came from the Vilnius area, where the check is different"
+  }
+ ],
+ "germany": [
+  {
+   "he": "אם בן המשפחה היה אזרח, או גר שם דרך קבע לפני הרדיפה",
+   "en": "Whether the relative was a citizen, or lived there permanently before the persecution"
+  },
+  {
+   "he": "מתי ולמה עזבו, ומה קרה לאזרחות",
+   "en": "When and why they left, and what happened to the citizenship"
+  },
+  {
+   "he": "אילו מסמכים מחברים כל דור עד אליכם",
+   "en": "Which documents connect each generation down to you"
+  }
+ ],
+ "romania": [
+  {
+   "he": "אם בן המשפחה היה אזרח רומני, ואיך ומתי האזרחות אבדה, אם אבדה",
+   "en": "Whether the relative was a Romanian citizen, and how and when the citizenship was lost, if it was"
+  },
+  {
+   "he": "באיזו מדינה העיירה נמצאת היום. זה יכול להשפיע על מספר הדורות",
+   "en": "Which country the town is in today. This can affect the number of generations"
+  },
+  {
+   "he": "אם תצטרכו ללמוד רומנית. היום יש דרישת שפה לרוב המבקשים",
+   "en": "Whether you would need to learn Romanian. Most applicants now face a language requirement"
+  }
+ ],
+ "hungary": [
+  {
+   "he": "אם בן המשפחה היה אזרח הונגרי, ולא רק נולד שם",
+   "en": "Whether the relative was a Hungarian citizen, not just born there"
+  },
+  {
+   "he": "אם הוא שוחרר מהאזרחות כשעזב",
+   "en": "Whether they were released from citizenship when they left"
+  },
+  {
+   "he": "אם צריך לדעת הונגרית. יש מסלולים שדורשים שפה",
+   "en": "Whether you would need Hungarian. Some routes require the language"
+  }
+ ],
+ "greece": [
+  {
+   "he": "איפה ומתי בן המשפחה נולד ביוון",
+   "en": "Where and when the relative was born in Greece"
+  },
+  {
+   "he": "אם הוא רשום במרשם העירוני או בקהילה היהודית",
+   "en": "Whether they appear in the municipal register or Jewish community records"
+  },
+  {
+   "he": "אם ואיך האזרחות אבדה",
+   "en": "Whether and how the citizenship was lost"
+  }
+ ],
+ "france": [
+  {
+   "he": "אם ההורה או הסב היה אזרח צרפתי, ולא רק נולד שם",
+   "en": "Whether the parent or grandparent was a French citizen, not just born there"
+  },
+  {
+   "he": "אם המשפחה שמרה על קשר רשמי: דרכון, רישום בקונסוליה או תעודות",
+   "en": "Whether the family kept an official link: passport, consular registration or certificates"
+  },
+  {
+   "he": "אילו מסמכים מחברים כל דור עד אליכם",
+   "en": "Which documents connect each generation down to you"
+  }
+ ],
+ "other": [
+  {
+   "he": "באיזו מדינה העיירה נמצאת היום, ולאיזו מדינה היא השתייכה אז",
+   "en": "Which country the town is in today, and which it belonged to then"
+  },
+  {
+   "he": "איזו אזרחות הייתה לבן המשפחה. לחלק מהמדינות האחרות יש מסלולים לצאצאים",
+   "en": "What citizenship the relative held. Some other countries have routes for descendants"
+  },
+  {
+   "he": "אם יש ענף אחר במשפחה",
+   "en": "Whether there is another family line"
+  }
+ ],
+ "unknown": [
+  {
+   "he": "מאיזו עיר או עיירה הגיעו. שאלו את המבוגרים במשפחה",
+   "en": "Which town they came from. Ask the older relatives"
+  },
+  {
+   "he": "מה כתוב על המצבה, בתעודת העולה ובכתובה",
+   "en": "What the gravestone, immigrant certificate and ketubah say"
+  },
+  {
+   "he": "איזה שם היה למשפחה לפני שהשתנה בארץ",
+   "en": "What the family name was before it changed in Israel"
+  }
+ ]
 };
+const STEPS = [
+ {
+  "he": "לאסוף מהבית: דרכונים ישנים, תעודת עולה, כתובה, מכתבים ותמונות של מצבות.",
+  "en": "Gather from home: old passports, immigrant certificates, ketubah, letters and gravestone photos."
+ },
+ {
+  "he": "לרשום לכל דור שם, מקום ושנה, גם אם לא בטוחים.",
+  "en": "Write down a name, place and year for each generation, even if unsure."
+ },
+ {
+  "he": "לפני שמוציאים סכום גדול, לשאול עורך דין שמכיר את אותה מדינה.",
+  "en": "Before spending a large sum, ask a lawyer who knows that country."
+ }
+];
 
 /* Same scoring as the WhatsApp bot (bot.py). */
 function score(a){
-  const reasons=[]; let p=0, route="";
-  const deep = a.relative==="great"||a.relative==="further";
-  if(a.country==="poland"){ route="routePoland";
-    if(a.left==="pre1920"){p=8;reasons.push("plPre1920");}
-    else{ p=72;reasons.push("plLived");
-      if(a.left==="1951plus"){p=45;reasons.push("pl1951");}
-      if(a.left==="1946_1950"){p-=20;reasons.push("pl4950");}
-      if(a.left==="unknown"){p-=15;reasons.push("plLeftUnknown");}
-      if(a.loss==="yes"){p=Math.min(p,15);reasons.push("plLossYes");}
-      if(a.loss==="unknown"){p-=20;reasons.push("plLossUnknown");}
-      if(a.loss==="no")reasons.push("plLossNo");
-      if(a.line==="yes"){p=Math.round(p*.35);reasons.push("plLineYes");}
-      if(a.line==="unknown")p-=8; }
-  } else if(a.country==="lithuania"){ route="routeLith";
-    if(a.left==="pre1920"){p=12;reasons.push("ltPre1920");}else{p=68;reasons.push("ltOk");}
-    if(a.loss==="yes")reasons.push("ltLoss"); reasons.push("ltVilna");
-  } else if(a.country==="germany"){ route="routeGer";
-    if(a.left==="1933_1945"){p=78;reasons.push("deOk");} else if(a.left==="unknown"){p=45;reasons.push("deUnknown");} else {p=15;reasons.push("deNo");}
-  } else if(a.country==="romania"){ route="routeRo";
-    if(a.left==="pre1920"){p=15;reasons.push("roPre1920");} else if(a.left==="1920_1932"||a.left==="unknown"){p=50;reasons.push("roOk");} else {p=70;reasons.push("roOk");}
-    if(a.relative==="further"){p=8;reasons.push("roFar");}
-  } else if(a.country==="hungary"){ route="routeHu"; p=50; reasons.push("huOk","huLang");
-  } else if(a.country==="greece"){ route="routeGr";
-    if(a.left==="1946_1950"||a.left==="1951plus"){p=60;reasons.push("grOk");} else if(a.left==="1933_1945"){p=45;reasons.push("grOk","grEarly");} else {p=35;reasons.push("grEarly");}
-    if(a.line==="yes"){p-=15;reasons.push("grLine");}
-  } else if(a.country==="france"){ route="routeFr"; p=a.left==="1951plus"?60:40; reasons.push("frOk","frBorn"); if(a.left!=="1951plus")reasons.push("frOld");
-  } else if(a.country==="other"){ route="routeOther"; p=6; reasons.push("otherNo","otherBranch");
-  } else { route="routeUnknown"; p=30; reasons.push("unknownWhere"); }
-  if(deep&&p>20){p-=8;reasons.push("deep");}
-  if(a.relative==="parent"&&p>20)p+=5;
-  p=Math.max(3,Math.min(90,Math.round(p)));
-  const steps=["sCollect"];
-  const per={poland:["sPl1","sPl2","sPl3","sPl4"],lithuania:["sLt1","sLt2","sLt3"],germany:["sDe1","sDe2"],romania:["sRo1","sRo2"],
-    hungary:["sHu1","sHu2"],greece:["sGr1","sGr2"],france:["sFr1","sFr2"],other:["sOther"]};
-  steps.push(...(per[a.country]||["sUnknown"]));
-  if(p>=20)steps.push("sLawyer");
-  return {p,route,reasons,steps};
+  const unsure=["left","loss","line"].filter(k=>a[k]==="unknown").length;
+  const kind=a.country==="unknown"||a.country==="other"||unsure>=2?"Info":a.left==="pre1920"&&["poland","lithuania","romania"].includes(a.country)?"Other":"Check";
+  return {kind,checks:CHECKS[a.country]||CHECKS.unknown};
 }
 
 function draftEmail(a){
@@ -621,7 +663,7 @@ function summary(res){
   return [t("sumHead"),
     `• ${t("sumCountry")}: ${label("country",answers.country)}`,`• ${t("sumRel")}: ${label("relative",answers.relative)}`,
     `• ${t("sumLeft")}: ${label("left",answers.left)}`,`• ${t("sumLoss")}: ${label("loss",answers.loss)}`,
-    `• ${t("sumLine")}: ${label("line",answers.line)}`,`${t("sumRes")}: ${res.p}% – ${L(R[res.route])}`,
+    `• ${t("sumLine")}: ${label("line",answers.line)}`,
     t("sumEnd")].join("\n");
 }
 
@@ -642,11 +684,10 @@ $("wa").addEventListener("click",e=>{ if(!$("c-priv").checked){ e.preventDefault
 
 function showResult(scroll){
   const res=score(answers);
-  const band=res.p>=60?["bandGood","--good","subGood"]:res.p>=30?["bandMid","--mid","subMid"]:["bandLow","--low","subLow"];
-  $("pct").textContent=res.p+"%"; $("stamp").style.setProperty("--c",`var(${band[1]})`);
-  $("plabel").textContent=t(band[0]); $("rtitle").textContent=L(R[res.route]); $("rsub").textContent=t(band[2]);
-  const ul=$("reasons"); ul.textContent=""; for(const k of res.reasons){const li=document.createElement("li");li.textContent=L(R[k]);ul.append(li);}
-  const ol=$("steps"); ol.textContent=""; for(const k of res.steps){const li=document.createElement("li");li.textContent=L(R[k]);ol.append(li);}
+  $("stamp").style.setProperty("--c","var(--stamp)");
+  $("plabel").textContent=t("band"+res.kind); $("rtitle").textContent=label("country",answers.country); $("rsub").textContent=t("sub"+res.kind);
+  const ul=$("reasons"); ul.textContent=""; for(const k of res.checks){const li=document.createElement("li");li.textContent=L(k);ul.append(li);}
+  const ol=$("steps"); ol.textContent=""; for(const k of STEPS){const li=document.createElement("li");li.textContent=L(k);ol.append(li);}
   $("draft").textContent=draftEmail(answers);
   updateWa();
   $("quiz").hidden=true; $("result").hidden=false;
