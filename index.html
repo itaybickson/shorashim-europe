@@ -665,7 +665,7 @@ function summary(res){
 }
 
 /* The WhatsApp button works only after the privacy box is ticked; the choices are written into the message. */
-const CONSENT_VERSION="2026-12-07b";
+const CONSENT_VERSION="2026-12-08";
 function consentLine(){
   const yn=id=>$(id).checked?t("yes"):t("no");
   return `${t("sumC")} (${CONSENT_VERSION}): ${t("sumCP")} – ${yn("c-priv")}, ${t("sumCN")} – ${yn("c-news")}`;
